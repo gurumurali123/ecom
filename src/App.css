@@ -1,0 +1,57 @@
+.app {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+
+.app h1 {
+  margin: 0 0 24px;
+  color: #172033;
+  text-align: center;
+}
+
+.search-label {
+  display: block;
+  margin-bottom: 8px;
+  color: #172033;
+  font-weight: bold;
+}
+
+.search-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #aeb6c3;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.search-input:focus {
+  outline: 2px solid #2463eb;
+  outline-offset: 2px;
+}
+
+.results-count {
+  margin: 16px 0;
+  color: #697386;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.no-results {
+  padding: 32px;
+  border: 1px solid #dfe3ea;
+  border-radius: 12px;
+  color: #697386;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
